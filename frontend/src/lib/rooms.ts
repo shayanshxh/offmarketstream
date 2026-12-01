@@ -1,0 +1,16 @@
+export const ROOM_OPTIONS = [
+  'Kitchen',
+  'Bathroom',
+  'Bedroom',
+  'Living Room',
+  'Dining Room',
+  'Hallway',
+  'Basement',
+  'Attic',
+  'Garage',
+  'Laundry',
+  'Utility',
+  'Exterior',
+  'Roof',
+  'Yard',
+]

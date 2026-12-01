@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Environment
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Vercel
+.vercel
+
+# Backend
+backend/.venv/
+backend/**/__pycache__/
+backend/*.db
+backend/uploads/
+backend/.env
+deploy/.env.production
+deploy/.ssh/
+*.zip
+
+# ML training artifacts
+ml/.venv/
+ml/data/
+ml/runs/
+ml/.env.ml
+ml/latest_dataset.txt
+ml/yolov8n.pt
+backend/models/
