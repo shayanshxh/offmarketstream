@@ -6,8 +6,8 @@ AI Real Estate Investment Analyzer (FCCU FYP). FastAPI backend, YOLOv8 + Gemini 
 
 - **Frontend:** React + Vite + TypeScript + Tailwind (`frontend/`)
 - **Backend:** FastAPI + SQLite + JWT (`backend/`)
-- **Deployed UI:** https://prop-iq-eight.vercel.app  
-  (API runs locally for full analysis; Vercel hosts the frontend)
+- **Deployed website:** http://3.14.42.168/  
+  (frontend and API are served together by nginx on the Lightsail server)
 
 ## Quick start
 

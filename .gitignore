@@ -21,9 +21,6 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Vercel
-.vercel
-
 # Backend
 backend/.venv/
 backend/**/__pycache__/

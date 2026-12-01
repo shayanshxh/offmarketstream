@@ -9,7 +9,6 @@ Last verified: **2026-11-09**
 | **Site (IP)** | http://3.14.42.168/ |
 | **API health** | http://3.14.42.168/api/health |
 | **GitHub repo** | https://github.com/shayanshxh/offmarketstream |
-| **Old Vercel UI** | https://prop-iq-eight.vercel.app (optional; not wired to Lightsail API unless env updated) |
 
 ## AWS Lightsail
 

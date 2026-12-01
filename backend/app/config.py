@@ -19,7 +19,6 @@ class Settings(BaseSettings):
         "http://localhost:5173",
         "http://127.0.0.1:5173",
         "http://localhost:4173",
-        "https://prop-iq-eight.vercel.app",
         "http://3.14.42.168",
     ]
     # Env: RENTCAST_API_KEY (deploy/.env.production on Lightsail via systemd EnvironmentFile).
