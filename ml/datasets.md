@@ -45,7 +45,7 @@ Use **one** primary dataset for the first training run (~1–2 hours on a GPU). 
 3. Save locally (never commit):
 
 ```powershell
-cd c:\Users\Moiz Khan\realEstate\ml
+cd ml
 copy .env.ml.example .env.ml
 # Edit .env.ml and set ROBOFLOW_API_KEY=...
 ```
@@ -53,7 +53,7 @@ copy .env.ml.example .env.ml
 ## Download + train (local GPU)
 
 ```powershell
-cd c:\Users\Moiz Khan\realEstate\ml
+cd ml
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt

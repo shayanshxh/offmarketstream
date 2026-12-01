@@ -3,7 +3,7 @@
 set -euo pipefail
 
 APP_ROOT="/var/www/offmarketstream"
-REPO_URL="${REPO_URL:-https://github.com/Moiz1Khan/PropertyDamageDetection.git}"
+REPO_URL="${REPO_URL:-https://github.com/shayanshxh/offmarketstream.git}"
 
 export DEBIAN_FRONTEND=noninteractive
 

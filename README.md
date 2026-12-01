@@ -68,3 +68,9 @@ SECRET_KEY=...            # JWT signing key — set a long random value in produ
 ## Design doc
 
 See `docs/AI_Real_Estate_Investment_Analyzer_Data_System_Design.pdf`
+
+## Notes for evaluators
+
+- The SQLite database is **created and seeded automatically on first API start** (`backend/app/main.py` → `seed_if_empty`), so no `.db` file needs to be committed.
+- Trained YOLO weights (`backend/models/damage_yolov8n/best.pt`) are **not committed** (binary artifact, not part of the source submission). The app still runs without them; `GET /api/health` reports `damageModel: "missing"`. To enable full photo inspection, follow `ml/README.md` (`download_dataset.py` → `train_yolov8.py` → `export_to_backend.py`).
+- No API keys or `.env` files are committed — copy `backend/.env.example` to `backend/.env` and fill in your own values.

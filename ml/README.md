@@ -12,7 +12,7 @@ See **[datasets.md](./datasets.md)**. Default: **building-damage-insurance** (~5
 ## Steps
 
 ```powershell
-cd "c:\Users\Moiz Khan\realEstate\ml"
+cd ml
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt

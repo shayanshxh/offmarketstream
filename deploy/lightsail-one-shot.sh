@@ -10,6 +10,6 @@ grep -qF "$GITHUB_ACTIONS_PUB" ~/.ssh/authorized_keys 2>/dev/null || echo "$GITH
 chmod 600 ~/.ssh/authorized_keys
 
 TMP=/tmp/offmarketstream-bootstrap.sh
-curl -fsSL "https://raw.githubusercontent.com/Moiz1Khan/PropertyDamageDetection/main/deploy/bootstrap-server.sh" -o "$TMP"
+curl -fsSL "https://raw.githubusercontent.com/shayanshxh/offmarketstream/main/deploy/bootstrap-server.sh" -o "$TMP"
 chmod +x "$TMP"
 bash "$TMP"
